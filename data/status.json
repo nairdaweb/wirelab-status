@@ -1,7 +1,7 @@
 {
  "version": 1,
- "checkedAt": "2026-12-18T14:15:30Z",
- "accountedUntil": "2026-12-18T14:15:30Z",
+ "checkedAt": "2026-12-18T18:59:30Z",
+ "accountedUntil": "2026-12-18T18:59:30Z",
  "services": [
   {
    "id": "web",
@@ -17,7 +17,7 @@
    "prelaunch": false,
    "state": "up",
    "since": "2026-11-17T21:15:33Z",
-   "ms": 735,
+   "ms": 553,
    "code": 200
   },
   {
@@ -34,7 +34,7 @@
    "prelaunch": false,
    "state": "up",
    "since": "2026-11-17T21:15:33Z",
-   "ms": 1160,
+   "ms": 830,
    "code": 200
   },
   {
@@ -49,11 +49,10 @@
    },
    "link": "https://blog.wirelab.pl/",
    "prelaunch": false,
-   "state": "degraded",
-   "since": "2026-12-18T14:15:18Z",
-   "ms": 6250,
-   "code": 200,
-   "detail": "slow"
+   "state": "up",
+   "since": "2026-12-18T18:59:25Z",
+   "ms": 1018,
+   "code": 200
   },
   {
    "id": "forum",
@@ -69,7 +68,7 @@
    "prelaunch": true,
    "state": "up",
    "since": "2026-11-17T21:15:33Z",
-   "ms": 681,
+   "ms": 646,
    "code": 200
   },
   {
@@ -86,7 +85,7 @@
    "prelaunch": false,
    "state": "up",
    "since": "2026-10-14T20:56:13Z",
-   "ms": 667,
+   "ms": 447,
    "code": 401
   },
   {
@@ -102,7 +101,7 @@
    "prelaunch": false,
    "state": "up",
    "since": "2026-10-14T20:56:13Z",
-   "ms": 1538
+   "ms": 1257
   }
  ]
 }
